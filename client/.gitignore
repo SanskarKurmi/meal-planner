@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+client/node_modules/
+
+# build output
+dist/
+build/
+
+# cache and history
+.cache/
+.history/
+.parcel-cache/
+coverage/
+.next/
+.DS_Store

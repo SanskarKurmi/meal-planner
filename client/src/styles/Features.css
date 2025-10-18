@@ -1,0 +1,124 @@
+.features {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: var(--features-bg); /* 🔹 NEW */
+  color: #6f8a79;
+  background-color: var(--page-bg);
+}
+
+.features-title {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background-color: var(--page-card);
+  padding: 2rem;
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+  .features {
+    padding: 2rem 1rem;
+  }
+  
+  .features-title {
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 500px;
+  }
+  
+  .feature-card {
+    padding: 1.5rem;
+  }
+  
+  .feature-icon {
+    font-size: 2.2rem;
+  }
+}
+
+/* Mobile Devices (max-width: 480px) */
+@media (max-width: 480px) {
+  .features {
+    padding: 1.5rem 0.5rem;
+  }
+  
+  .features-title {
+    font-size: 1.4rem;
+    margin-bottom: 1.2rem;
+  }
+  
+  .features-grid {
+    gap: 1.2rem;
+  }
+  
+  .feature-card {
+    padding: 1.2rem;
+  }
+  
+  .feature-icon {
+    font-size: 2rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .feature-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .feature-card p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+}
+
+/* Large Screens (min-width: 1200px) */
+@media (min-width: 1200px) {
+  .features {
+    padding: 5rem 2rem;
+  }
+  
+  .features-title {
+    font-size: 2.3rem;
+  }
+  
+  .features-grid {
+    gap: 2.5rem;
+  }
+  
+  .feature-card {
+    padding: 2.5rem;
+  }
+}

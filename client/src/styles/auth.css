@@ -1,0 +1,177 @@
+/* src/styles/auth.css */
+
+.auth-container {
+  min-height: 100vh;
+  margin-top: -8.5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef); /* light gradient */
+}
+
+.auth-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  background: #ffffff;
+  padding: 20px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.auth-card:hover {
+  transform: translateY(-3px);
+}
+
+.auth-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #343a40;
+}
+
+.auth-btn {
+  background: #007bff;
+  border: none;
+  font-weight: 500;
+  padding: 10px;
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+}
+
+.auth-btn:hover {
+  background: #0056b3;
+}
+
+.auth-link {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+/* Wrapper for input + icon */
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* Eye icon styling */
+.password-toggle-icon {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  color: #6c757d;
+  font-size: 1.2rem;
+}
+
+.password-toggle-icon:hover {
+  color: #000; /* Darker on hover */
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+  .auth-container {
+    padding: 1rem;
+    margin-top: -5%;
+  }
+  
+  .auth-card {
+    padding: 1.5rem;
+    max-width: 450px;
+  }
+  
+  .auth-title {
+    font-size: 1.6rem;
+  }
+  
+  .auth-btn {
+    padding: 12px;
+    font-size: 1rem;
+  }
+}
+
+/* Mobile Devices (max-width: 480px) */
+@media (max-width: 480px) {
+  .auth-container {
+    padding: 0.5rem;
+    margin-top: -3%;
+    min-height: 100vh;
+  }
+  
+  .auth-card {
+    padding: 1rem;
+    margin: 0.5rem;
+    max-width: 100%;
+    width: calc(100% - 1rem);
+  }
+  
+  .auth-title {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+  
+  .auth-btn {
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+  
+  .password-toggle-icon {
+    font-size: 1rem;
+    right: 8px;
+  }
+  
+  /* Improve form spacing on mobile */
+  .form-group {
+    margin-bottom: 1rem;
+  }
+  
+  .form-control {
+    padding: 0.6rem;
+    font-size: 1rem;
+  }
+}
+
+/* Extra small devices (max-width: 360px) */
+@media (max-width: 360px) {
+  .auth-container {
+    padding: 0.25rem;
+  }
+  
+  .auth-card {
+    margin: 0.25rem;
+    width: calc(100% - 0.5rem);
+    padding: 0.8rem;
+  }
+  
+  .auth-title {
+    font-size: 1.2rem;
+  }
+  
+  .auth-btn {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Large Screens (min-width: 1200px) */
+@media (min-width: 1200px) {
+  .auth-card {
+    max-width: 450px;
+    padding: 2.5rem;
+  }
+  
+  .auth-title {
+    font-size: 2rem;
+  }
+  
+  .auth-btn {
+    padding: 15px;
+    font-size: 1.1rem;
+  }
+}
