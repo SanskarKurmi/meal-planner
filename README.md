@@ -88,7 +88,7 @@ npm install
 1. **Start the Backend Server**:
 ```bash
 cd backend
-npm start
+node server.js
 ```
 Server will run on `http://localhost:5000`
 
